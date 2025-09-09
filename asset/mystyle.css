@@ -1,0 +1,112 @@
+
+.contact-section {
+  background-color: rgb(7, 122, 113);
+}
+
+.section {
+  padding: 20px;
+  text-align: left;
+}
+
+.form-group {
+  margin: 10px;
+}
+
+.input-nama-email {
+  width: 25%;
+  height: 10px;
+  padding: 10px;
+  margin: 2px;
+  margin-left: 35px;
+  margin-right: 25px;
+}
+
+.button-kirim {
+  padding: 5px 40px;
+  background-color: rgb(121, 122, 122);
+  color: rgb(255, 255, 255);
+  border-radius: 5px;
+  border-color: black;
+  
+  
+}
+.button-all {
+  padding: 10px 30px;
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  border-radius: 5px;
+  border-color: black;
+  
+  
+}
+
+
+.bg-tpr{
+    background-color: rgb(7, 122, 113);
+}
+
+.bg-img{
+   background-image: url("Terrier combi_4.png");     /* Gambar lokal */
+      background-size: cover;                  /* Menyesuaikan ukuran */
+      background-repeat: no-repeat;            /* Tidak diulang */
+      background-position: center center;      /* Posisi tengah */
+}
+
+.bg-tprA{
+    background-color: rgb(238, 237, 236);
+}
+
+.side-right{
+    margin-right: 100px;
+    margin-top: 0px;
+    margin-bottom: -70px;
+
+}
+
+.koenigsegg-font {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 36px;
+      color: #ffffff;
+    }
+.koenigsegg-font-A {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 36px;
+      color: #000000;
+    }
+
+
+
+.side-right-wer{
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: -70px;
+}
+
+.push-top{
+    margin-top: 50px;
+}
+
+.font-besar{
+    font-size: 100px;
+}
+
+.tepi-kiri{
+    text-align: start;
+}
+
+.margintepi-kiri {
+  margin-left: 45px;
+}
+
+.margintepi-bottom{
+  margin-bottom: 50px;
+}
+
+.margintepikiri {
+  margin-left: 25px;
+  
+}
+
+.warna-biru{
+  background-color: #ffffff;
+}
